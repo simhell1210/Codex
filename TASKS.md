@@ -11,7 +11,6 @@
 
 ## Next
 
-- [ ] Run local workflow test: edit, diff, review, commit.
 - [ ] Connect Codex Cloud.
 - [ ] Run cloud PR workflow test.
 - [ ] Decide first-tier skill list.
@@ -25,6 +24,8 @@
 
 ## Done
 
+- [x] Run local workflow test: edit, diff, review, commit, push.
+- [x] Configure GitHub SSH authentication for this workspace.
 - [x] Configure repository Git user name/email.
 - [x] Connect GitHub remote for this workspace.
 - [x] Initialize this workspace as a local Git repository.

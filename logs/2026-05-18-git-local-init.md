@@ -22,7 +22,11 @@
 - The remote returned no heads, which indicates the GitHub repository is reachable and likely has no branch pushed yet.
 - First local commit was created: `135e2a8 Initial capability building workspace`.
 - GitHub CLI browser authentication completed for `simhell1210`, but this Codex shell cannot push because its network environment points to an unavailable proxy port and cannot connect to the active local proxy from inside the sandbox.
+- GitHub SSH authentication was configured from a normal terminal.
+- Remote was switched to SSH: `git@github.com:simhell1210/Codex.git`.
+- `main` was successfully pushed to GitHub and set to track `origin/main`.
 
 ## Next action
 
-- Push `main` to GitHub from a normal local terminal, or retry inside Codex after fixing the shell proxy environment.
+- Keep SSH as the default GitHub authentication path for this workspace.
+- Use the GitHub sync stability plan if future push/pull problems appear.
