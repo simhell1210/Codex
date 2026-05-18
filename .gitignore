@@ -1,0 +1,20 @@
+.DS_Store
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.token
+secrets/
+
+# Dependency and build output
+node_modules/
+dist/
+build/
+.cache/
+
+# Editor and tool noise
+.idea/
+.vscode/
+*.log
